@@ -49,7 +49,7 @@ Data analysis and reporting using Google Sheets and Excel.
 > *"🚧 Actively building out the projects below — check back soon"*
 
 ## 🛠️ Data Analytics Projects
-[Link Text]
+[revenue-at-risk-churn-analysis](https://github.com/Adityayan/revenue-at-risk-churn-analysis)
 ---
 
 
