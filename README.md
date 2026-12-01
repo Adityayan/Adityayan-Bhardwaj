@@ -1,8 +1,4 @@
 <h1 align="left"> Adityayan Bhardwaj 
- <a href="https://x.com/Adityayan_B" taget="blank">
-    <img src="https://skillicons.dev/icons?i=twitter" alt="LinkedIn" />
-  </a>
-
 </h1>
 
 <h3 align="left">
