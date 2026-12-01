@@ -49,28 +49,9 @@ Data analysis and reporting using Google Sheets and Excel.
 > *"🚧 Actively building out the projects below — check back soon"*
 
 ## 🛠️ Data Analytics Projects
-- SQL
-- Excel
-- Python
-- Power BI
-
 
 ---
 
-## 🌟 Philosophy
-I see software as craftsmanship.
-
-Every project is an opportunity to think deeply, learn continuously, and build something useful.
-
-Mathematics teaches precision.
-Physics develops intuition.
-Programming turns ideas into reality.
-Linux reveals how systems work.
-Writing transforms understanding into knowledge others can use.
-
-I'm interested not only in writing code, but in building tools and ideas that are elegant, practical, and understandable.
-
----
 
 
 <p align="center">
