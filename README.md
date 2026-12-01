@@ -50,7 +50,7 @@ Data analysis and reporting using Google Sheets and Excel.
 
 ## 🛠️ Data Analytics Projects
 1) [revenue-at-risk-churn-analysis](https://github.com/Adityayan/revenue-at-risk-churn-analysis)
-2) 
+2) [ecommerce-funnel-analysis](https://github.com/Adityayan/ecommerce-funnel-analysis)
 ---
 
 
