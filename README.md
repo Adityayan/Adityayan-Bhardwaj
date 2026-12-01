@@ -49,13 +49,9 @@ Data analysis and reporting using Google Sheets and Excel.
 > *"🚧 Actively building out the projects below — check back soon"*
 
 ## 🛠️ Data Analytics Projects
-
+[Link Text]
 ---
 
 
 
-<p align="center">
 
-<strong>"Understanding is more valuable than memorization."</strong>
-
-</p>
